@@ -13,12 +13,6 @@ These puzzles are as interview prep, company training, university coursework, pr
 ### Years I participate
 
 - [2022](2022)
-- 2021
-- 2020
-- 2019
-- 2018
-- 2017
-- 2016
-- 2015
+- [2026](2026)
 
 EOF

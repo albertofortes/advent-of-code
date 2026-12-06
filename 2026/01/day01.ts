@@ -69,3 +69,5 @@ console.log('Map count: ', suppliesMap.size)
 console.log('challengeOne: ', challengeOne(sortedSupplies))
 console.log('challengeTwo: ', challengeTwo(sortedSupplies))
 */
+
+module.exports = { challengeOne, challengeTwo }
