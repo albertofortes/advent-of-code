@@ -1,4 +1,9 @@
-# 🎄 Advent of Code 2022 🎄
+# 🎄 Advent of Code 2026 🎄
+
+## Instructions
+
+- Use node 24: `nvm use 24``
+- test: `npm test`
 
 ## URL
 
